@@ -7,12 +7,23 @@ VALUES (nextval('Mouton_SEQ'), 'Shirley', '2000-01-13');
 
 INSERT INTO Cloche(id)
 VALUES (nextval('Cloche_SEQ'));
-
+INSERT INTO Cloche(id)
+VALUES (nextval('Cloche_SEQ'));
+INSERT INTO Cloche(id)
+VALUES (nextval('Cloche_SEQ'));
 INSERT INTO Cloche(id)
 VALUES (nextval('Cloche_SEQ'));
 
-INSERT INTO Cloche(id)
-VALUES (nextval('Cloche_SEQ'));
+INSERT INTO Enclos(id) 
+VALUES (nextval('Enclos_SEQ'));
+INSERT INTO Enclos(id) 
+VALUES (nextval('Enclos_SEQ'));
+INSERT INTO Enclos(id) 
+VALUES (nextval('Enclos_SEQ'));
 
-INSERT INTO Cloche(id)
-VALUES (nextval('Cloche_SEQ'));
+INSERT INTO Patou(id) 
+VALUES (nextval('Patou_SEQ'));
+INSERT INTO Patou(id) 
+VALUES (nextval('Patou_SEQ'));
+INSERT INTO Patou(id) 
+VALUES (nextval('Patou_SEQ'));
